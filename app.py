@@ -15,8 +15,8 @@ from sklearn.metrics import (
 st.set_page_config(page_title="StrokeLens", page_icon="🔎", layout="wide")
 
 # lokasi file hasil notebook (ubah kalau letaknya berbeda)
-FILE_PREDIKSI = "prediksi_semua_kombinasi.csv"
-FILE_THRESHOLD = "threshold_semua_kombinasi.csv"
+FILE_PREDIKSI = "artifacts/prediksi_semua_kombinasi.csv"
+FILE_THRESHOLD = "artifacts/threshold_semua_kombinasi.csv"
 FILE_MODEL = "artifacts/best_model.joblib"
 FILE_META = "artifacts/meta.json"
 
